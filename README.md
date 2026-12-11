@@ -2,7 +2,7 @@
 
 หน้ารวมระบบที่พัฒนาไว้ กด "เข้าใช้งาน" แล้วไปที่ระบบนั้นได้ทันที
 
-เว็บ: https://tekkillerz2004.github.io/hub/
+เว็บ: https://sarayut17447.github.io/hub/
 
 ## เพิ่มระบบใหม่
 
@@ -14,7 +14,7 @@
   "title": "ชื่อระบบ",
   "description": "ระบบนี้ทำอะไร 1-2 บรรทัด",
   "icon": "pin",
-  "url": "https://tekkillerz2004.github.io/my-system/",
+  "url": "https://sarayut17447.github.io/my-system/",
   "status": "ready",
   "tags": ["คำค้น", "หมวด"]
 }
