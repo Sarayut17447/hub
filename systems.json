@@ -1,0 +1,11 @@
+[
+  {
+    "id": "geofinder",
+    "title": "GeoFinder",
+    "description": "หาพิกัดสถานที่จากไฟล์ Excel ตรวจบนแผนที่ แล้วส่งออกเป็น Excel พร้อมละติจูด/ลองจิจูด ไฟล์ไม่ถูกอัปโหลด",
+    "icon": "pin",
+    "url": "https://tekkillerz2004.github.io/GeoFinder/",
+    "status": "ready",
+    "tags": ["แผนที่", "พิกัด", "Excel"]
+  }
+]

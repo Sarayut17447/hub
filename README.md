@@ -1,0 +1,31 @@
+# HUB · หน้าศูนย์รวมระบบงาน
+
+หน้ารวมระบบที่พัฒนาไว้ กด "เข้าใช้งาน" แล้วไปที่ระบบนั้นได้ทันที
+
+เว็บ: https://tekkillerz2004.github.io/hub/
+
+## เพิ่มระบบใหม่
+
+เพิ่ม 1 รายการใน `systems.json` แล้ว push ขึ้น `main` (GitHub Actions อัปเว็บให้เอง)
+
+```json
+{
+  "id": "my-system",
+  "title": "ชื่อระบบ",
+  "description": "ระบบนี้ทำอะไร 1-2 บรรทัด",
+  "icon": "pin",
+  "url": "https://tekkillerz2004.github.io/my-system/",
+  "status": "ready",
+  "tags": ["คำค้น", "หมวด"]
+}
+```
+
+- `status`: `ready` = พร้อมใช้งาน (มีปุ่มเข้าใช้งาน), `dev` = กำลังพัฒนา (ปุ่ม "เร็วๆ นี้")
+- `icon`: `pin`, `chart`, `table`, `doc`, `tag`, `app`
+- `url` ต้องขึ้นต้นด้วย `https://` หรือ `http://`
+
+## ดูบนเครื่อง
+
+```powershell
+python -m http.server 8766    # เปิด http://127.0.0.1:8766/
+```

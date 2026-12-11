@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HUB · หน้าศูนย์รวมระบบงาน</title>
+<meta name="description" content="รวมระบบงานที่พัฒนาไว้ กดเข้าใช้งานได้ทันที">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="hub.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">HUB</span>
+      <div>
+        <h1>หน้าศูนย์รวมระบบงาน</h1>
+        <p class="sub">รวมระบบที่พัฒนาไว้ เลือกแล้วกด “เข้าใช้งาน” ได้ทันที ไม่ต้องติดตั้ง</p>
+      </div>
+    </div>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="ค้นหาระบบ…" autocomplete="off" aria-label="ค้นหาระบบ">
+      <kbd>/</kbd>
+    </label>
+  </header>
+
+  <nav class="chips" id="chips" aria-label="กรองตามสถานะ"></nav>
+
+  <main>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </main>
+
+  <footer class="foot">
+    <span>แต่ละระบบเปิดในแท็บใหม่ · ข้อมูลที่ใช้ในระบบอยู่ในเครื่องของผู้ใช้</span>
+  </footer>
+</div>
+<script src="hub.js"></script>
+</body>
+</html>
