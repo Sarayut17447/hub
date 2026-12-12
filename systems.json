@@ -14,7 +14,7 @@
   },
   {
     "id": "promotion-checker",
-    "title": "Promotion Checker",
+    "title": "Promotion Intelligence",
     "description": "ตรวจป้ายโปรโมชัน (PowerPoint/PDF) เทียบกับบันทึก Word ทั้งราคา โปรโมชัน และวันที่ ไฟล์ไม่ถูกอัปโหลด",
     "icon": "tag",
     "url": "https://sarayut17447.github.io/PromotionChecker/",
