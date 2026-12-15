@@ -4,7 +4,7 @@
     "title": "GeoFinder",
     "description": "หาพิกัดสถานที่จากไฟล์ Excel ตรวจบนแผนที่ แล้วส่งออกเป็น Excel พร้อมละติจูด/ลองจิจูด",
     "icon": "pin",
-    "url": "https://sarayut17447.github.io/GeoFinder/",
+    "url": "https://geofinder-7ur.pages.dev/",
     "status": "ready",
     "tags": [
       "แผนที่",
@@ -18,7 +18,7 @@
     "title": "Promotion Intelligence",
     "description": "ตรวจป้ายโปรโมชัน (PowerPoint/PDF) เทียบกับบันทึก Word ทั้งราคา โปรโมชัน และวันที่",
     "icon": "tag",
-    "url": "https://sarayut17447.github.io/PromotionChecker/",
+    "url": "https://promotionchecker.pages.dev/",
     "status": "ready",
     "tags": [
       "โปรโมชัน",

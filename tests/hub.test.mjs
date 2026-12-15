@@ -28,3 +28,10 @@ test("page makes no email-login claim", () => {
 test("dataNote is escaped on the card", () => {
   assert.match(read("hub.js"), /esc\(s\.dataNote\)/);
 });
+
+test("system cards open the password-gated Cloudflare sites, not the old github.io links", () => {
+  const urls = Object.fromEntries(systems.map((s) => [s.id, s.url]));
+  assert.ok(Object.values(urls).every((u) => !u.includes("github.io")), JSON.stringify(urls));
+  assert.ok(Object.values(urls).includes("https://geofinder-7ur.pages.dev/"));
+  assert.ok(Object.values(urls).includes("https://promotionchecker.pages.dev/"));
+});
