@@ -2,7 +2,7 @@
   {
     "id": "geofinder",
     "title": "GeoFinder",
-    "description": "หาพิกัดสถานที่จากไฟล์ Excel ตรวจบนแผนที่ แล้วส่งออกเป็น Excel พร้อมละติจูด/ลองจิจูด ไฟล์ไม่ถูกอัปโหลด",
+    "description": "หาพิกัดสถานที่จากไฟล์ Excel ตรวจบนแผนที่ แล้วส่งออกเป็น Excel พร้อมละติจูด/ลองจิจูด",
     "icon": "pin",
     "url": "https://sarayut17447.github.io/GeoFinder/",
     "status": "ready",
@@ -10,12 +10,13 @@
       "แผนที่",
       "พิกัด",
       "Excel"
-    ]
+    ],
+    "dataNote": "ส่งชื่อสถานที่ ตำบล อำเภอ จังหวัด ไป OpenStreetMap เพื่อหาพิกัด (ถามก่อนทุกครั้ง)"
   },
   {
     "id": "promotion-checker",
     "title": "Promotion Intelligence",
-    "description": "ตรวจป้ายโปรโมชัน (PowerPoint/PDF) เทียบกับบันทึก Word ทั้งราคา โปรโมชัน และวันที่ ไฟล์ไม่ถูกอัปโหลด",
+    "description": "ตรวจป้ายโปรโมชัน (PowerPoint/PDF) เทียบกับบันทึก Word ทั้งราคา โปรโมชัน และวันที่",
     "icon": "tag",
     "url": "https://sarayut17447.github.io/PromotionChecker/",
     "status": "ready",
@@ -23,6 +24,7 @@
       "โปรโมชัน",
       "ป้ายราคา",
       "Word"
-    ]
+    ],
+    "dataNote": "ตรวจในเครื่อง ไฟล์จะถูกส่งให้ผู้ดูแลเฉพาะเมื่อกดส่งแจ้งข้อผิดพลาด"
   }
 ]

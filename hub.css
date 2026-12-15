@@ -137,3 +137,8 @@ kbd {
   kbd { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.card p.data-note { margin: 0; flex: none; font-size: 13px; color: #A9B8D3; }
+.safety { margin-top: 28px; padding: 18px 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.safety h2 { margin: 0 0 8px; font-size: 16px; }
+.safety ul { margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.8; }

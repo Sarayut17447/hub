@@ -16,13 +16,18 @@
   "icon": "pin",
   "url": "https://sarayut17447.github.io/my-system/",
   "status": "ready",
-  "tags": ["คำค้น", "หมวด"]
+  "tags": ["คำค้น", "หมวด"],
+  "dataNote": "ข้อมูลอะไรออกนอกเครื่องผู้ใช้ ไปที่ไหน (ไม่มี = เขียนว่าไฟล์ไม่ออกจากเครื่อง)"
 }
 ```
 
 - `status`: `ready` = พร้อมใช้งาน (มีปุ่มเข้าใช้งาน), `dev` = กำลังพัฒนา (ปุ่ม "เร็วๆ นี้")
 - `icon`: `pin`, `chart`, `table`, `doc`, `tag`, `app`
 - `url` ต้องขึ้นต้นด้วย `https://` หรือ `http://`
+- `dataNote`: ต้องเขียนตามจริง แสดงบนการ์ดพร้อม 🔒
+- ระบบที่ต้องจำกัดเฉพาะ @cpall.co.th: ขึ้นบน Cloudflare Pages แล้วเพิ่ม hostname เข้า Access application
+
+เทสต์: `node --test tests/`
 
 ## ดูบนเครื่อง
 
