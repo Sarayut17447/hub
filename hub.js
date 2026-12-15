@@ -40,6 +40,7 @@ function normalize(item) {
     url: safeUrl(item.url),
     status: item.status === "dev" ? "dev" : "ready",
     tags: Array.isArray(item.tags) ? item.tags.map(String) : [],
+    dataNote: String(item.dataNote || ""),
   };
 }
 
@@ -59,6 +60,7 @@ function card(s) {
     </div>
     <h2>${esc(s.title)}</h2>
     <p>${esc(s.description)}</p>
+    ${s.dataNote ? `<p class="data-note"><span aria-hidden="true">🔒</span> ${esc(s.dataNote)}</p>` : ""}
     ${s.tags.length ? `<div class="tags">${s.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
     ${ready
       ? `<a class="go" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="เข้าใช้งาน ${esc(s.title)} (เปิดแท็บใหม่)">เข้าใช้งาน ${ARROW}</a>`

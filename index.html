@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
 <title>HUB · หน้าศูนย์รวมระบบงาน</title>
 <meta name="description" content="รวมระบบงานที่พัฒนาไว้ กดเข้าใช้งานได้ทันที">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -32,8 +34,17 @@
     <div class="grid" id="grid" aria-live="polite"></div>
   </main>
 
+  <section class="safety" aria-labelledby="safetyTitle">
+    <h2 id="safetyTitle">ความปลอดภัยของข้อมูล</h2>
+    <ul>
+      <li>เข้าใช้ระบบต้องกรอก<b>รหัสผ่านทีม</b> (ตรวจที่เซิร์ฟเวอร์ก่อนส่งไฟล์ใดๆ) ขอรหัสได้จากผู้ดูแล</li>
+      <li>ไฟล์ที่เปิดในระบบประมวลผลในเครื่องของคุณ ข้อยกเว้นของแต่ละระบบระบุไว้ที่การ์ด (🔒)</li>
+      <li>ไม่มีตัวติดตามหรือเก็บสถิติการใช้งานในโค้ดของเรา</li>
+    </ul>
+  </section>
+
   <footer class="foot">
-    <span>แต่ละระบบเปิดในแท็บใหม่ · ข้อมูลที่ใช้ในระบบอยู่ในเครื่องของผู้ใช้</span>
+    <span>แต่ละระบบเปิดในแท็บใหม่</span>
   </footer>
 </div>
 <script src="hub.js"></script>
