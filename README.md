@@ -25,7 +25,7 @@
 - `icon`: `pin`, `chart`, `table`, `doc`, `tag`, `app`
 - `url` ต้องขึ้นต้นด้วย `https://` หรือ `http://`
 - `dataNote`: ต้องเขียนตามจริง แสดงบนการ์ดพร้อม 🔒
-- ระบบที่ต้องจำกัดเฉพาะ @cpall.co.th: ขึ้นบน Cloudflare Pages แล้วเพิ่ม hostname เข้า Access application
+- ระบบที่ต้องใช้รหัสผ่านทีม: ขึ้นบน Cloudflare Pages พร้อม `functions/_middleware.js` (คัดจาก GeoFinder) และตั้งค่าลับ `TEAM_PASSWORD`
 
 เทสต์: `node --test tests/`
 

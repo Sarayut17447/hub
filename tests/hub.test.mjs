@@ -16,9 +16,13 @@ test("no card claims files are never uploaded", () => {
 
 test("page has the data safety section and locks itself down", () => {
   const page = read("index.html");
-  for (const part of ["Content-Security-Policy", "no-referrer", "ความปลอดภัยของข้อมูล", "@cpall.co.th"]) {
+  for (const part of ["Content-Security-Policy", "no-referrer", "ความปลอดภัยของข้อมูล", "รหัสผ่านทีม"]) {
     assert.ok(page.includes(part), part);
   }
+});
+
+test("page makes no email-login claim", () => {
+  assert.ok(!read("index.html").includes("@cpall.co.th"));
 });
 
 test("dataNote is escaped on the card", () => {
