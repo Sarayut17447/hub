@@ -33,7 +33,7 @@
     "description": "ใส่รหัสสาขา 7-Eleven แล้วหามัสยิด วัด โรงเรียน โรงพยาบาล ตลาด ธนาคารรอบร้าน บนแผนที่ พร้อมระยะทาง และส่งออกเป็น Excel",
     "icon": "pin",
     "url": "https://nearby-poi-api.tekkillerz2004.workers.dev/",
-    "status": "dev",
+    "status": "ready",
     "tags": [
       "แผนที่",
       "7-Eleven",
