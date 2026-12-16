@@ -26,5 +26,20 @@
       "Word"
     ],
     "dataNote": "ตรวจในเครื่อง ไฟล์จะถูกส่งให้ผู้ดูแลเฉพาะเมื่อกดส่งแจ้งข้อผิดพลาด"
+  },
+  {
+    "id": "nearby-poi-finder",
+    "title": "Nearby POI Finder",
+    "description": "ใส่รหัสสาขา 7-Eleven แล้วหามัสยิด วัด โรงเรียน โรงพยาบาล ตลาด ธนาคารรอบร้าน บนแผนที่ พร้อมระยะทาง และส่งออกเป็น Excel",
+    "icon": "pin",
+    "url": "https://nearby-poi-api.tekkillerz2004.workers.dev/",
+    "status": "dev",
+    "tags": [
+      "แผนที่",
+      "7-Eleven",
+      "POI",
+      "Excel"
+    ],
+    "dataNote": "ต้องล็อกอินทีม ค้นจากฐานข้อมูลบน Cloudflare ก่อน ถ้าไม่พอจะส่งพิกัดสาขาไป OpenStreetMap (Overpass)"
   }
 ]
