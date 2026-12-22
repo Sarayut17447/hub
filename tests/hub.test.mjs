@@ -35,3 +35,12 @@ test("system cards open the password-gated Cloudflare sites, not the old github.
   assert.ok(Object.values(urls).includes("https://geofinder-7ur.pages.dev/"));
   assert.ok(Object.values(urls).includes("https://promotionchecker.pages.dev/"));
 });
+
+test("Nearby POI Finder is shown as under development (no way in from the hub)", () => {
+  const nearby = systems.find((s) => s.id === "nearby-poi-finder");
+  assert.equal(nearby.status, "dev");
+});
+
+test("a dev card's button says กำลังพัฒนา", () => {
+  assert.match(read("hub.js"), /<span class="go disabled" aria-disabled="true">กำลังพัฒนา<\/span>/);
+});

@@ -64,7 +64,7 @@ function card(s) {
     ${s.tags.length ? `<div class="tags">${s.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
     ${ready
       ? `<a class="go" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="เข้าใช้งาน ${esc(s.title)} (เปิดแท็บใหม่)">เข้าใช้งาน ${ARROW}</a>`
-      : `<span class="go disabled" aria-disabled="true">เร็วๆ นี้</span>`}
+      : `<span class="go disabled" aria-disabled="true">กำลังพัฒนา</span>`}
   </article>`;
 }
 
